@@ -1,0 +1,9 @@
+This file i write the step to create the Token:
+
+Setting
+Developer Setting
+Token (classic)
+Generate new Token
+Expiry
+repo
+Generate Token;;;;
